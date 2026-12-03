@@ -1,0 +1,14 @@
+{
+  "name": "akademik-api",
+  "version": "1.0.0",
+  "description": "API MataKuliah dan Mahasiswa dengan Express.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
